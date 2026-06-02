@@ -2,7 +2,7 @@
 
 🎓 MS in Data Science Graduate from Rowan University
 
-📊 Aspiring Data Analyst passionate about transforming data into actionable insights through analytics, visualization, and machine learning.
+📊 Data Analyst and MS Data Science Graduate passionate about transforming data into actionable insights through analytics, visualization, and machine learning.
 
 ## Technical Skills
 
@@ -16,6 +16,16 @@
 * Data Visualization
 * Data Warehousing
 * Git & GitHub
+
+## Core Competencies
+
+- Data Analysis
+- Data Visualization
+- Business Intelligence
+- Machine Learning
+- Statistical Analysis
+- ETL & Data Warehousing
+- Dashboard Development
 
 ## Featured Projects
 
@@ -41,6 +51,7 @@ Data Analyst | Business Analyst | Reporting Analyst Opportunities
 
 ## Connect With Me
 
+* Email: deepshika.eluri.ds@gmail.com 
 * LinkedIn: [www.linkedin.com/in/deepshika-eluri-b7ba5123a](http://www.linkedin.com/in/deepshika-eluri-b7ba5123a)
 * GitHub: github.com/Deepi2475 
 
